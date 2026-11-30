@@ -40,7 +40,12 @@ export default defineConfig({
   output: 'static',
   adapter: vercel(),
   // Stop afgezegd: oude flyer-/QR-links niet laten doodlopen.
-  redirects: { '/goud-verkopen/odoorn': '/goud-verkopen' },
+  redirects: {
+    '/goud-verkopen/odoorn': '/goud-verkopen',
+    '/goud-verkopen/ommen': '/goud-verkopen',
+    '/goud-verkopen/oirschot': '/goud-verkopen',
+    '/goud-verkopen/huissen': '/goud-verkopen',
+  },
 
   // Zonder deze lijst vertrouwt Astro de `Host`/`X-Forwarded-Host` van de proxy
   // niet en valt `Astro.url` terug op `https://localhost`. De CSRF-check

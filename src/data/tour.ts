@@ -813,42 +813,6 @@ export const tourSteden: TourStad[] = [
     ],
   },
   {
-    slug: 'ommen',
-    naam: 'Ommen',
-    adres: 'Markt 17',
-    postcode: '7731 BB',
-    intro: intro('Ommen'),
-    foto: 'tourAchter',
-    stops: [
-      stop('Dinsdag 1 december', '2026-12-01', 'Brasserie Tante Pos'),
-      stop('Woensdag 2 december', '2026-12-02', 'Brasserie Tante Pos'),
-    ],
-  },
-  {
-    slug: 'oirschot',
-    naam: 'Oirschot',
-    adres: 'Rijkesluisstraat 6',
-    postcode: '5688 ED',
-    intro: intro('Oirschot'),
-    foto: 'tourOpLocatie',
-    stops: [
-      stop('Dinsdag 1 december', '2026-12-01', 'De Smaakerij'),
-      stop('Woensdag 2 december', '2026-12-02', 'De Smaakerij'),
-    ],
-  },
-  {
-    slug: 'huissen',
-    naam: 'Huissen',
-    adres: 'Wagenweg 12e',
-    postcode: '6852 DW',
-    intro: intro('Huissen'),
-    foto: 'tourZijkant',
-    stops: [
-      stop('Donderdag 3 december', '2026-12-03', 'De Kuul'),
-      stop('Vrijdag 4 december', '2026-12-04', 'De Kuul'),
-    ],
-  },
-  {
     slug: 'silvolde',
     naam: 'Silvolde',
     adres: 'Prins Bernhardstraat 4',

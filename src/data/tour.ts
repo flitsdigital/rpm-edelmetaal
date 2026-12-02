@@ -813,6 +813,14 @@ export const tourSteden: TourStad[] = [
     ],
   },
   {
+    slug: 'vledder',
+    naam: 'Vledder',
+    adres: 'Lesturgeonplein 5',
+    intro: intro('Vledder'),
+    foto: 'tourAchter',
+    stops: [stop('Woensdag 2 december', '2026-12-02', 'Restaurant De Tippe')],
+  },
+  {
     slug: 'silvolde',
     naam: 'Silvolde',
     adres: 'Prins Bernhardstraat 4',

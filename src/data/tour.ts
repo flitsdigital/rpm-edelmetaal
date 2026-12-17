@@ -961,6 +961,15 @@ export const tourSteden: TourStad[] = [
     ],
   },
   {
+    slug: 'onstwedde',
+    naam: 'Onstwedde',
+    adres: 'Dorpsstraat 5',
+    postcode: '9591 AR',
+    intro: intro('Onstwedde'),
+    foto: 'tourOpLocatie',
+    stops: [stop('Woensdag 16 december', '2026-12-16', 'Zalencentrum De Brinkhof')],
+  },
+  {
     slug: 'beilen',
     naam: 'Beilen',
     adres: 'Paltz 7',
@@ -992,6 +1001,15 @@ export const tourSteden: TourStad[] = [
     intro: intro('Lemelerveld'),
     foto: 'tourZijkant',
     stops: [stop('Vrijdag 18 december', '2026-12-18', 'Kulturhus Lemelerveld')],
+  },
+  {
+    slug: 'jubbega',
+    naam: 'Jubbega',
+    adres: 'Ericalaan 24-A',
+    postcode: '8411 VK',
+    intro: intro('Jubbega'),
+    foto: 'tourAchter',
+    stops: [stop('Zaterdag 19 december', '2026-12-19', 'MFC De Kompenije')],
   },
 ];
 
